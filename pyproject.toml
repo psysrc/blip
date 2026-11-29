@@ -18,15 +18,15 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.2.0"
-ruff = "^0.17.5"
+ruff = "^0.17.6"
 pytest-cov = "^7.1.0"
 pre-commit = "^4.7.0"
 pyinstaller = "^6.22.3"
 markdown-it-py = "^4.3.0"
-ty = "^0.0.107"
+ty = "^0.0.111"
 pytest-xdist = "^3.8.0"
-filelock = "^4.2.12"
-hypothesis = "^6.170.15"
+filelock = "^4.3.1"
+hypothesis = "^6.170.17"
 
 [tool.pytest.ini_options]
 # Put the repository root on sys.path, so that `test.common` always resolves to this project's
